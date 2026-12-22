@@ -2,12 +2,19 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wlr70btxK2gSB+8PRjEsrVBXRzIoOdXKq/H6b5tLpTY=' 'sha256-qnKBpGsr7nLVfYf3EP99TghbbERoGw63lVbdJRPJbqg=' 'sha256-+gnH5UaqQPw3BYgBGWQsnilhAUTU7kWFxNikw7yc4dM=' 'sha256-rjWU6nCYdtvYLZfeFiSOS6Wc6WW8oju2OgMn/Sh9I+s='; style-src 'sha256-C8MDGqE3BI4LSm+Wkpio6OkgybF4BDQFvMOCkQ1ky/w='; img-src 'self' data: blob:; connect-src https://qandtbqonydzxfofbfhn.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src blob:">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wlr70btxK2gSB+8PRjEsrVBXRzIoOdXKq/H6b5tLpTY=' 'sha256-qnKBpGsr7nLVfYf3EP99TghbbERoGw63lVbdJRPJbqg=' 'sha256-ebBrJdRhaDIQhD+m18aMhywmu0Xm/uptCsLEXO3hux8=' 'sha256-sA+m8rm4fYYkEdDyvdiWjsBRaR9wjk+LFcpTzUtcNbI='; style-src 'sha256-z9YDbzLMR8ydL6/gxBJ9sDGq6MS5KSooWEdvTAnN9oo='; img-src 'self' data: blob:; connect-src https://qandtbqonydzxfofbfhn.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src blob:; manifest-src 'self'; worker-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
 <title>Sistema de Gestão Integrada M&amp;P Engenharia</title>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik0mYW1wO1AgRW5nZW5oYXJpYSI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMjAiIHJ4PSIyOCIgZmlsbD0iIzBFM0IyOSIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjQgODhWMzRMNDUgNjJMNjYgMzRWODgiLz48cGF0aCBkPSJNNjYgMzRINzlhMTcgMTcgMCAwIDEgMCAzNEg2NiIvPjwvZz48Y2lyY2xlIGN4PSIyNCIgY3k9Ijg4IiByPSI5IiBmaWxsPSIjMkU5RTZCIi8+PC9zdmc+" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0E3B29">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="M&amp;P Gestão">
 <style>:root{--verde:#0E3B29;--verde2:#2E9E6B;--verde3:#E8F3EC;--texto:#1d2a24;--cinza:#6b7570;--borda:#dfe5e1;--fundo:#ffffff;--erro:#b3261e;--alerta:#a96800;--azul:#1f5fa8;--raio:10px}
 *{box-sizing:border-box}
 html{font-size:15px}
@@ -97,10 +104,12 @@ code.destaque{font-size:1.1rem;padding:3px 8px;background:#fff}
 .login-topo{background:var(--verde);color:#fff;text-align:center;padding:28px 24px 22px}.login-topo img{height:64px}.login-topo h1{color:#fff;font-size:1.15rem;margin:14px 0 4px}.login-topo p{margin:0;font-style:italic;color:#bfe3cf;font-size:.92rem}
 .login-corpo{padding:26px 32px 28px}.login form{text-align:left}.login .nota{text-align:center}.login .dados{text-align:left}
 .rodape-marca{color:var(--cinza);font-size:.8rem;text-align:center;padding:18px 0 4px;border-top:1px solid var(--borda);margin-top:24px}
-@media (max-width:900px){.com-menu{grid-template-columns:1fr}.menu{position:static;height:auto}.grade2,.grade3{grid-template-columns:1fr}.span2,.span3{grid-column:auto}.conteudo{padding:16px}.graficos{grid-template-columns:1fr}}
+.menu-botao{display:none}
+@media (max-width:900px){.com-menu{grid-template-columns:1fr;align-content:start}.menu{position:sticky;top:0;z-index:20;height:auto;align-self:start;align-content:start;max-height:100vh;padding:10px 14px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px}.menu .marca em{display:none}.menu .marca img{height:32px}.menu-botao{display:block;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:8px;padding:8px 14px;font:inherit;cursor:pointer}.menu nav,.menu .menu-usuario{display:none;grid-column:1/-1}.menu.aberto{overflow:auto}.menu.aberto nav,.menu.aberto .menu-usuario{display:flex}.tabela-rolagem,.conteudo table{display:block;overflow-x:auto;white-space:nowrap}.grade2,.grade3{grid-template-columns:1fr}.span2,.span3{grid-column:auto}.conteudo{padding:16px}.graficos{grid-template-columns:1fr}}
 @media print{.menu,.acoes,form{display:none}.com-menu{display:block}}
 .grafico{position:relative;height:260px}
 
+body{padding-top:env(safe-area-inset-top)}.sgi-instalar{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:50;box-shadow:0 4px 14px rgba(0,0,0,.2)}.sgi-dica-ios{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;background:#0E3B29;color:#fff;padding:12px 40px 12px 14px;border-radius:12px;font-size:.9rem;box-shadow:0 4px 14px rgba(0,0,0,.25)}.sgi-dica-ios button{position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:1.3rem;cursor:pointer}
 body.ocupado{cursor:progress}body.ocupado::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;background:#2E9E6B;z-index:99;animation:sgi-barra 1s linear infinite}@keyframes sgi-barra{from{transform:translateX(-100%)}to{transform:translateX(100%)}}.sgi-visor{position:fixed;inset:0;z-index:100;background:rgba(14,59,41,.85);display:flex;flex-direction:column}.sgi-visor-barra{display:flex;gap:8px;align-items:center;padding:8px 12px;background:#0E3B29;color:#fff}.sgi-visor-barra span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sgi-visor iframe{flex:1;border:0;background:#fff}</style>
 </head>
 <body class="sem-menu">
@@ -131,6 +140,12 @@ window.SGI_iniciar = function (raiz) {
   const enviar = window.SGI_fetch || ((url, op) => fetch(url, op));
   const moeda = (v) => (Number(v) || 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
   const num = (s) => { s = String(s || '').trim(); if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.'); const n = Number(s); return Number.isFinite(n) ? n : 0; };
+
+  // Menu recolhível no celular
+  document_.querySelectorAll('.menu-botao').forEach((b) => b.addEventListener('click', () => {
+    const menu = b.closest('.menu'); const aberto = menu.classList.toggle('aberto');
+    b.setAttribute('aria-expanded', String(aberto)); b.textContent = aberto ? 'Fechar' : 'Menu';
+  }));
 
   // Confirmação antes de ações irreversíveis
   document_.querySelectorAll('form[data-confirmar]').forEach((f) => f.addEventListener('submit', (e) => { if (!window.confirm(f.dataset.confirmar)) e.preventDefault(); }));
@@ -297,6 +312,7 @@ if (!window.SGI_CASCA) document.addEventListener('DOMContentLoaded', () => windo
     document.body.className = doc.body.className;
     document.body.replaceChildren(...doc.body.childNodes);
     window.SGI_iniciar(document);
+    ofertaInstalar();
     if (ancora) { const el = document.getElementById(ancora); if (el) el.scrollIntoView(); } else window.scrollTo(0, 0);
   }
 
@@ -398,6 +414,30 @@ if (!window.SGI_CASCA) document.addEventListener('DOMContentLoaded', () => windo
       window.alert('Não foi possível enviar. Verifique a internet e tente de novo.');
     } finally { carregando = false; document.body.classList.remove('ocupado'); }
   });
+
+  // App no celular: registra o service worker e oferece a instalação
+  let pedidoInstalar = null;
+  const instalado = () => window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  const ehIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  function ofertaInstalar() {
+    if (instalado()) return;
+    if (pedidoInstalar && !document.querySelector('.sgi-instalar')) {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'botao primario sgi-instalar'; b.textContent = 'Instalar app';
+      b.addEventListener('click', async () => { const p = pedidoInstalar; pedidoInstalar = null; b.remove(); p.prompt(); await p.userChoice.catch(() => null); });
+      document.body.appendChild(b);
+    }
+    let fechada = false; try { fechada = localStorage.getItem('sgi-dica-ios') === '1'; } catch { /* modo privado */ }
+    if (ehIOS && !fechada && !document.querySelector('.sgi-dica-ios')) {
+      const d = document.createElement('div'); d.className = 'sgi-dica-ios'; d.setAttribute('role', 'note');
+      d.textContent = 'Use como app no iPhone: toque em Compartilhar e depois em "Adicionar à Tela de Início".';
+      const x = document.createElement('button'); x.type = 'button'; x.setAttribute('aria-label', 'Fechar'); x.textContent = '×';
+      x.addEventListener('click', () => { d.remove(); try { localStorage.setItem('sgi-dica-ios', '1'); } catch { /* modo privado */ } });
+      d.appendChild(x); document.body.appendChild(d);
+    }
+  }
+  window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); pedidoInstalar = e; ofertaInstalar(); });
+  window.addEventListener('appinstalled', () => { pedidoInstalar = null; document.querySelectorAll('.sgi-instalar').forEach((b) => b.remove()); });
+  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 
   carregar(caminhoAtual());
 }());
