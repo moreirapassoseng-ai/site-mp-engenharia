@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wlr70btxK2gSB+8PRjEsrVBXRzIoOdXKq/H6b5tLpTY=' 'sha256-qnKBpGsr7nLVfYf3EP99TghbbERoGw63lVbdJRPJbqg=' 'sha256-Q6puFUgrRc0ygM14SZm9d2P+0R+Z6X6qTJqNPuwK4CM=' 'sha256-sA+m8rm4fYYkEdDyvdiWjsBRaR9wjk+LFcpTzUtcNbI='; style-src 'sha256-DlrlV/mvHiD8guvcJN4Wz4kIm8C3ChdaxLeKQ0/pmEY='; img-src 'self' data: blob:; connect-src https://qandtbqonydzxfofbfhn.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src blob:; manifest-src 'self'; worker-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wlr70btxK2gSB+8PRjEsrVBXRzIoOdXKq/H6b5tLpTY=' 'sha256-qnKBpGsr7nLVfYf3EP99TghbbERoGw63lVbdJRPJbqg=' 'sha256-lZhraN96aoWgfEYMl5bMN88w7CNfvBm7k1YBFjbK+vU=' 'sha256-sA+m8rm4fYYkEdDyvdiWjsBRaR9wjk+LFcpTzUtcNbI='; style-src 'sha256-DlrlV/mvHiD8guvcJN4Wz4kIm8C3ChdaxLeKQ0/pmEY='; img-src 'self' data: blob:; connect-src https://qandtbqonydzxfofbfhn.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src blob:; manifest-src 'self'; worker-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
 <title>Sistema de Gestão Integrada M&amp;P Engenharia</title>
@@ -186,7 +186,8 @@ window.SGI_iniciar = function (raiz) {
     const alvo = form.querySelector(`input[name="${inp.dataset.base64}"]`);
     const nome = form.querySelector(`input[name="${inp.dataset.nome}"]`);
     if (!f) { alvo.value = ''; return; }
-    if (f.size > 5 * 1024 * 1024) { window.alert('Arquivo maior que 5 MB.'); inp.value = ''; return; }
+    const maxMb = Number(inp.dataset.max || 5);
+    if (f.size > maxMb * 1024 * 1024) { window.alert(`Arquivo maior que ${maxMb} MB.`); inp.value = ''; return; }
     const leitor = new FileReader();
     leitor.onload = () => { alvo.value = leitor.result; if (nome) nome.value = f.name; };
     leitor.readAsDataURL(f);
