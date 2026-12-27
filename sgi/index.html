@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wlr70btxK2gSB+8PRjEsrVBXRzIoOdXKq/H6b5tLpTY=' 'sha256-qnKBpGsr7nLVfYf3EP99TghbbERoGw63lVbdJRPJbqg=' 'sha256-ebBrJdRhaDIQhD+m18aMhywmu0Xm/uptCsLEXO3hux8=' 'sha256-sA+m8rm4fYYkEdDyvdiWjsBRaR9wjk+LFcpTzUtcNbI='; style-src 'sha256-z9YDbzLMR8ydL6/gxBJ9sDGq6MS5KSooWEdvTAnN9oo='; img-src 'self' data: blob:; connect-src https://qandtbqonydzxfofbfhn.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src blob:; manifest-src 'self'; worker-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wlr70btxK2gSB+8PRjEsrVBXRzIoOdXKq/H6b5tLpTY=' 'sha256-qnKBpGsr7nLVfYf3EP99TghbbERoGw63lVbdJRPJbqg=' 'sha256-Q6puFUgrRc0ygM14SZm9d2P+0R+Z6X6qTJqNPuwK4CM=' 'sha256-sA+m8rm4fYYkEdDyvdiWjsBRaR9wjk+LFcpTzUtcNbI='; style-src 'sha256-DlrlV/mvHiD8guvcJN4Wz4kIm8C3ChdaxLeKQ0/pmEY='; img-src 'self' data: blob:; connect-src https://qandtbqonydzxfofbfhn.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src blob:; manifest-src 'self'; worker-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
 <title>Sistema de Gestão Integrada M&amp;P Engenharia</title>
@@ -109,6 +109,28 @@ code.destaque{font-size:1.1rem;padding:3px 8px;background:#fff}
 @media print{.menu,.acoes,form{display:none}.com-menu{display:block}}
 .grafico{position:relative;height:260px}
 
+.trecho-legal{border-left:3px solid var(--verde);padding:8px 12px;margin:10px 0;background:#f6faf8;border-radius:0 8px 8px 0}.trecho-legal h3,.trecho-legal h4{margin:0 0 4px;font-size:.95rem;color:var(--verde)}.texto-legal{white-space:pre-line;margin:0;font-size:.92rem}.etiquetas{display:flex;flex-wrap:wrap;gap:6px}.formulario.linha{display:flex;flex-wrap:wrap;gap:10px;align-items:end}.formulario.linha label{flex:1;min-width:200px}
+/* Fiscal */
+.indicador{border:1px solid var(--borda);border-radius:var(--raio);padding:12px 14px;background:#fff}.indicador span{display:block;font-size:.82rem;color:var(--cinza)}.indicador .numero{display:block;font-size:1.35rem;font-weight:700;color:var(--verde)}
+.numero{font-variant-numeric:tabular-nums}td.numero,th.numero{text-align:right}
+tr.destaque td,.destaque{background:var(--verde3)}tr.melhor td{background:#dff3e7;font-weight:600}.cartao.melhor{border-color:var(--verde2);box-shadow:inset 4px 0 0 var(--verde2)}
+.st-atrasada{background:#fbe3e1;color:var(--erro)}.st-aguardar{background:#eef1ef;color:var(--cinza)}
+/* Fotos do laudo */
+.fotos-grade,.fotos-previa{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin:10px 0}
+.foto{margin:0;display:flex;flex-direction:column;gap:6px}.foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid var(--borda);background:#f4f6f5}
+.foto input{width:100%;font-size:.88rem}.foto-legenda{display:flex;gap:6px}.foto figcaption{font-size:.85rem;color:var(--cinza)}
+.fotos-envio label.botao{display:inline-block;cursor:pointer}.link.perigo{color:var(--erro)}
+/* Abas que não cabem no celular rolam para o lado */
+@media (max-width:760px){.abas{overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch}.abas a{white-space:nowrap;flex:0 0 auto}}
+
+/* Perícias */
+.secao-laudo{border-top:1px solid #e3e9e6;padding-top:.6rem;margin-top:.8rem}
+.secao-laudo textarea{width:100%;font-family:inherit;line-height:1.45}
+form.linha{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+form.linha input{flex:1;min-width:12rem}
+form.quesito{border-left:3px solid #2E9E6B;padding-left:.7rem;margin:.6rem 0}
+details summary{cursor:pointer;margin:.4rem 0;color:#0E3B29}
+
 body{padding-top:env(safe-area-inset-top)}.sgi-instalar{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:50;box-shadow:0 4px 14px rgba(0,0,0,.2)}.sgi-dica-ios{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;background:#0E3B29;color:#fff;padding:12px 40px 12px 14px;border-radius:12px;font-size:.9rem;box-shadow:0 4px 14px rgba(0,0,0,.25)}.sgi-dica-ios button{position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:1.3rem;cursor:pointer}
 body.ocupado{cursor:progress}body.ocupado::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;background:#2E9E6B;z-index:99;animation:sgi-barra 1s linear infinite}@keyframes sgi-barra{from{transform:translateX(-100%)}to{transform:translateX(100%)}}.sgi-visor{position:fixed;inset:0;z-index:100;background:rgba(14,59,41,.85);display:flex;flex-direction:column}.sgi-visor-barra{display:flex;gap:8px;align-items:center;padding:8px 12px;background:#0E3B29;color:#fff}.sgi-visor-barra span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sgi-visor iframe{flex:1;border:0;background:#fff}</style>
 </head>
@@ -149,6 +171,7 @@ window.SGI_iniciar = function (raiz) {
 
   // Confirmação antes de ações irreversíveis
   document_.querySelectorAll('form[data-confirmar]').forEach((f) => f.addEventListener('submit', (e) => { if (!window.confirm(f.dataset.confirmar)) e.preventDefault(); }));
+  document_.querySelectorAll('button[data-confirmar]').forEach((b) => b.addEventListener('click', (e) => { if (!window.confirm(b.dataset.confirmar)) { e.preventDefault(); e.stopImmediatePropagation(); } }));
 
   // Botões de ações demoradas (IA, NFS-e): mostram que estão trabalhando
   document_.querySelectorAll('form.aguardar').forEach((f) => f.addEventListener('submit', (e) => {
@@ -167,6 +190,65 @@ window.SGI_iniciar = function (raiz) {
     const leitor = new FileReader();
     leitor.onload = () => { alvo.value = leitor.result; if (nome) nome.value = f.name; };
     leitor.readAsDataURL(f);
+  }));
+
+  // Fotos do laudo: reduz no navegador (JPEG até 1600 px + miniatura) e envia em lote com legenda
+  document_.querySelectorAll('form[data-fotos]').forEach((form) => {
+    const arquivo = form.querySelector('[data-fotos-arquivo]');
+    const previa = form.querySelector('[data-fotos-previa]');
+    const botao = form.querySelector('[data-fotos-enviar]');
+    const campo = form.querySelector('input[name="fotos_json"]');
+    let lista = [];
+    const reduzir = async (f, max, qualidade) => {
+      let img;
+      try { img = await createImageBitmap(f, { imageOrientation: 'from-image' }); } catch {
+        img = await new Promise((ok, erro) => { const i = new Image(); i.onload = () => ok(i); i.onerror = erro; i.src = URL.createObjectURL(f); });
+      }
+      const w = img.width || img.naturalWidth; const h = img.height || img.naturalHeight;
+      const k = Math.min(1, max / Math.max(w, h));
+      const c = document.createElement('canvas'); c.width = Math.round(w * k); c.height = Math.round(h * k);
+      const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
+      return c.toDataURL('image/jpeg', qualidade);
+    };
+    const mostrar = () => {
+      previa.replaceChildren();
+      lista.forEach((f, i) => {
+        const fig = document.createElement('figure'); fig.className = 'foto';
+        const im = document.createElement('img'); im.src = f.miniatura; im.alt = 'Foto nova ' + (i + 1);
+        const leg = document.createElement('input'); leg.maxLength = 200; leg.placeholder = 'Legenda (ex.: captor no telhado)'; leg.value = f.legenda;
+        leg.addEventListener('input', () => { f.legenda = leg.value; });
+        const x = document.createElement('button'); x.type = 'button'; x.className = 'link perigo'; x.textContent = 'Tirar';
+        x.addEventListener('click', () => { lista.splice(i, 1); mostrar(); });
+        fig.append(im, leg, x); previa.appendChild(fig);
+      });
+      botao.hidden = !lista.length;
+    };
+    arquivo.addEventListener('change', async () => {
+      const novos = [...arquivo.files].slice(0, Math.max(0, 8 - lista.length));
+      if (arquivo.files.length > novos.length) window.alert('Envie até 8 fotos por vez.');
+      botao.disabled = true; botao.textContent = 'Preparando fotos';
+      for (const f of novos) {
+        try { lista.push({ imagem: await reduzir(f, 1600, 0.82), miniatura: await reduzir(f, 360, 0.7), legenda: '' }); } catch { window.alert('Não foi possível ler ' + f.name + '.'); }
+      }
+      arquivo.value = ''; botao.disabled = false; botao.textContent = 'Enviar fotos'; mostrar();
+    });
+    form.addEventListener('submit', (e) => {
+      if (!lista.length) { e.preventDefault(); return; }
+      campo.value = JSON.stringify(lista);
+      setTimeout(() => { botao.classList.add('carregando'); botao.textContent = 'Enviando'; }, 0);
+    });
+  });
+
+  // Selects que preenchem outros campos (ex.: tipo de serviço da NFS-e → código e alíquota)
+  document_.querySelectorAll('select[data-preencher]').forEach((sel) => sel.addEventListener('change', () => {
+    const op = sel.selectedOptions[0];
+    const form = sel.closest('form');
+    if (!op || !form) return;
+    for (const [k, v] of Object.entries(op.dataset)) {
+      if (k === 'info') { const alvo = form.querySelector('[data-info-alvo]'); if (alvo) alvo.textContent = v; continue; }
+      const campo = form.querySelector(`[name="${k}"]`);
+      if (campo) campo.value = v;
+    }
   }));
 
   // Editor de itens do orçamento
@@ -266,6 +348,23 @@ window.SGI_iniciar = function (raiz) {
   }
 };
 if (!window.SGI_CASCA) document.addEventListener('DOMContentLoaded', () => window.SGI_iniciar(document));
+
+// Copiar a senha do portal do Emissor Nacional (busca no servidor só quando o administrador clica)
+document.addEventListener('click', async (ev) => {
+  const b = ev.target.closest('[data-copiar-senha]');
+  if (!b) return;
+  const csrf = (document.querySelector('input[name=_csrf]') || {}).value || '';
+  const enviar = window.SGI_fetch || ((url, op) => fetch(url, op));
+  const texto = b.textContent;
+  try {
+    const r = await enviar(b.dataset.copiarSenha, { method: 'POST', headers: { 'x-csrf-token': csrf, Accept: 'application/json' }, credentials: 'include' });
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.erro || 'Erro');
+    await navigator.clipboard.writeText(j.senha);
+    b.textContent = 'Senha copiada';
+  } catch (e) { b.textContent = 'Não foi possível copiar'; }
+  setTimeout(() => { b.textContent = texto; }, 2500);
+});
 </script>
 <script>'use strict';
 // Casca do Sistema de Gestão Integrada M&P Engenharia (GitHub Pages).
