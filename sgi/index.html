@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wlr70btxK2gSB+8PRjEsrVBXRzIoOdXKq/H6b5tLpTY=' 'sha256-qnKBpGsr7nLVfYf3EP99TghbbERoGw63lVbdJRPJbqg=' 'sha256-lZhraN96aoWgfEYMl5bMN88w7CNfvBm7k1YBFjbK+vU=' 'sha256-sA+m8rm4fYYkEdDyvdiWjsBRaR9wjk+LFcpTzUtcNbI='; style-src 'sha256-DlrlV/mvHiD8guvcJN4Wz4kIm8C3ChdaxLeKQ0/pmEY='; img-src 'self' data: blob:; connect-src https://qandtbqonydzxfofbfhn.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src blob:; manifest-src 'self'; worker-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wlr70btxK2gSB+8PRjEsrVBXRzIoOdXKq/H6b5tLpTY=' 'sha256-qnKBpGsr7nLVfYf3EP99TghbbERoGw63lVbdJRPJbqg=' 'sha256-wLs75RqSQvs3Zso1HORmEn69wk/Ap3K5Q98AVshfywk=' 'sha256-sA+m8rm4fYYkEdDyvdiWjsBRaR9wjk+LFcpTzUtcNbI='; style-src 'sha256-/sopc4a4lBMvV89fEX8aOy68LTc+QhtQsky05yKVGhg='; img-src 'self' data: blob:; connect-src https://qandtbqonydzxfofbfhn.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src blob:; manifest-src 'self'; worker-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
 <title>Sistema de Gestão Integrada M&amp;P Engenharia</title>
@@ -130,6 +130,31 @@ form.linha{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
 form.linha input{flex:1;min-width:12rem}
 form.quesito{border-left:3px solid #2E9E6B;padding-left:.7rem;margin:.6rem 0}
 details summary{cursor:pointer;margin:.4rem 0;color:#0E3B29}
+/* Painel executivo */
+.painel-cab{align-items:flex-end;margin-bottom:12px}.painel-cab h1{font-size:1.45rem;letter-spacing:-.01em}
+.filtro-periodo label{display:flex;align-items:center;gap:8px;font-size:.85rem;color:var(--cinza);margin:0}.filtro-periodo select{width:auto;padding:6px 10px;font-size:.88rem}
+.abas-painel{display:flex;gap:4px;border-bottom:1px solid var(--borda);margin-bottom:16px;overflow-x:auto}
+.abas-painel a{padding:9px 14px;color:var(--cinza);font-size:.9rem;font-weight:600;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.abas-painel a:hover{color:var(--verde);text-decoration:none}.abas-painel a.ativa{color:var(--verde);border-bottom-color:var(--verde2)}
+.atencao{display:flex;gap:12px;align-items:flex-start;background:#fffaf0;border:1px solid #f0d9a8;border-radius:var(--raio);padding:10px 14px;margin-bottom:14px;font-size:.88rem}
+.atencao-titulo{display:flex;align-items:center;gap:6px;font-weight:700;color:var(--alerta);white-space:nowrap}.atencao-titulo svg{width:15px;height:15px}
+.atencao ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:3px}
+.kpis2{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin-bottom:16px}
+.kpi2{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:11px 13px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.kpi2-topo{display:flex;align-items:center;gap:7px;font-size:.76rem;color:var(--cinza);text-transform:uppercase;letter-spacing:.03em;font-weight:600}
+.kpi2-icone{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:6px;background:var(--verde3);color:var(--verde2);flex:none}.kpi2-icone svg{width:13px;height:13px}
+.kpi2 strong{font-size:1.2rem;color:var(--texto);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpi2 small{color:var(--cinza);font-size:.78rem}
+.kpi2.atencao .kpi2-icone{background:#fdf1d8;color:var(--alerta)}.kpi2.ruim .kpi2-icone{background:#fbe4e2;color:var(--erro)}.kpi2.ruim strong{color:var(--erro)}
+.delta{font-style:normal;font-weight:700;margin-right:2px}.delta.sobe{color:#1b7a4c}.delta.desce{color:var(--erro)}
+.graficos2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.graficos2 .cartao{margin-bottom:0}.graficos2+.cartao,.graficos2+section{margin-top:14px}
+.graficos2 .largo2{grid-column:span 2}.graficos2 .largo3{grid-column:1/-1}.graficos2 h2,.doc-grade h3{font-size:.95rem}.graficos2 .grafico{height:230px}
+.tabela-compacta{width:100%;border-collapse:collapse;font-size:.85rem}.tabela-compacta th{font-size:.74rem;text-transform:uppercase;color:var(--cinza);text-align:left;padding:6px 8px;border-bottom:1px solid var(--borda)}
+.tabela-compacta td{padding:7px 8px;border-bottom:1px solid #eef2f0;vertical-align:top}.tabela-compacta .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.tabela-compacta td.corta{max-width:380px}
+.doc-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:6px 24px;margin-bottom:12px}.doc-grade h3{margin:.6rem 0 .3rem;color:var(--verde)}
+.lista-status{list-style:none;margin:0;padding:0}.lista-status li{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid #eef2f0;font-size:.88rem}
+@media (max-width:1100px){.graficos2{grid-template-columns:repeat(2,minmax(0,1fr))}.graficos2 .largo2{grid-column:1/-1}}
+@media (max-width:700px){.graficos2{grid-template-columns:1fr}.graficos2 .largo2,.graficos2 .largo3{grid-column:auto}.atencao{flex-direction:column;gap:6px}.kpis2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 body{padding-top:env(safe-area-inset-top)}.sgi-instalar{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:50;box-shadow:0 4px 14px rgba(0,0,0,.2)}.sgi-dica-ios{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;background:#0E3B29;color:#fff;padding:12px 40px 12px 14px;border-radius:12px;font-size:.9rem;box-shadow:0 4px 14px rgba(0,0,0,.25)}.sgi-dica-ios button{position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:1.3rem;cursor:pointer}
 body.ocupado{cursor:progress}body.ocupado::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;background:#2E9E6B;z-index:99;animation:sgi-barra 1s linear infinite}@keyframes sgi-barra{from{transform:translateX(-100%)}to{transform:translateX(100%)}}.sgi-visor{position:fixed;inset:0;z-index:100;background:rgba(14,59,41,.85);display:flex;flex-direction:column}.sgi-visor-barra{display:flex;gap:8px;align-items:center;padding:8px 12px;background:#0E3B29;color:#fff}.sgi-visor-barra span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sgi-visor iframe{flex:1;border:0;background:#fff}</style>
@@ -331,22 +356,60 @@ window.SGI_iniciar = function (raiz) {
     });
   });
 
-  // Gráficos do dashboard
+  // Gráficos do painel executivo
   const g = document_.querySelector('#graficos');
   if (g && window.Chart) {
     const dados = JSON.parse(g.dataset.graficos || '{}');
-    const cores = ['#2E9E6B', '#0E3B29', '#7cc8a0', '#e3a21a', '#1f5fa8', '#b3261e', '#8a6fb5', '#5aa9c9', '#9aa5a0'];
+    // paleta categórica validada (ordem fixa): verde da marca, azul, laranja, violeta, amarelo, rosa
+    const C = ['#2E9E6B', '#257de0', '#f47230', '#6a4ce2', '#f2a600', '#ee7fac'];
+    const CINZA = '#b9c2bd';
     Chart.defaults.font.family = 'Segoe UI, system-ui, sans-serif';
+    Chart.defaults.font.size = 11;
+    Chart.defaults.color = '#6b7570';
     Chart.defaults.maintainAspectRatio = false;
-    const inteiro = { x: { ticks: { precision: 0 } }, y: { ticks: { precision: 0 } } };
-    const el = (id) => document_.querySelector('#' + id);
-    const fmt = { callbacks: { label: (c) => ` ${c.dataset.label ? c.dataset.label + ': ' : ''}${typeof c.raw === 'number' && c.chart.canvas.id !== 'g-funil' && c.chart.canvas.id !== 'g-orcamentos' && c.chart.canvas.id !== 'g-laudos' ? moeda(c.raw) : c.raw}` } };
-    if (el('g-financeiro')) new Chart(el('g-financeiro'), { type: 'bar', data: { labels: dados.financeiro.meses, datasets: [{ label: 'Receitas', data: dados.financeiro.receitas, backgroundColor: '#2E9E6B' }, { label: 'Despesas', data: dados.financeiro.despesas, backgroundColor: '#e3a21a' }] }, options: { plugins: { tooltip: fmt } } });
-    if (dados.funil && el('g-funil')) new Chart(el('g-funil'), { type: 'bar', data: { labels: dados.funil.rotulos, datasets: [{ label: 'Empresas', data: dados.funil.valores, backgroundColor: dados.funil.rotulos.map((_, i) => (i === 6 ? '#b9c2bd' : i === 5 ? '#0E3B29' : '#2E9E6B')) }] }, options: { indexAxis: 'y', scales: inteiro, plugins: { legend: { display: false } } } });
-    if (el('g-orcamentos')) new Chart(el('g-orcamentos'), { type: 'doughnut', data: { labels: dados.orcamentos.rotulos, datasets: [{ data: dados.orcamentos.valores, backgroundColor: cores }] }, options: { plugins: { legend: { position: 'right' } } } });
-    if (el('g-areas')) new Chart(el('g-areas'), { type: 'doughnut', data: { labels: dados.areas.rotulos, datasets: [{ data: dados.areas.valores, backgroundColor: cores }] }, options: { plugins: { tooltip: fmt } } });
-    if (el('g-laudos')) new Chart(el('g-laudos'), { type: 'bar', data: { labels: dados.laudos.rotulos, datasets: [{ label: 'Emitidos', data: dados.laudos.valores, backgroundColor: '#0E3B29' }] }, options: { scales: inteiro, plugins: { legend: { display: false } } } });
+    Chart.defaults.plugins.legend.labels.boxWidth = 10;
+    Chart.defaults.plugins.legend.labels.boxHeight = 10;
+    Chart.defaults.plugins.legend.labels.useBorderRadius = true;
+    Chart.defaults.plugins.legend.labels.borderRadius = 2;
+    Chart.defaults.plugins.legend.position = 'top';
+    Chart.defaults.plugins.legend.align = 'end';
+    const compacto = (v) => (Math.abs(v) >= 1e6 ? (v / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' mi' : Math.abs(v) >= 1e3 ? (v / 1e3).toLocaleString('pt-BR', { maximumFractionDigits: 0 }) + ' mil' : String(v));
+    const grade = { color: '#eef2f0' };
+    const eixoValor = (dinheiro) => ({ beginAtZero: true, grid: grade, border: { display: false }, ticks: { precision: 0, maxRotation: 0, callback: (v) => (dinheiro ? 'R$ ' + compacto(v) : v) } });
+    const eixoCat = { grid: { display: false }, border: { color: '#dfe5e1' }, ticks: { maxRotation: 0 } };
+    const dica = (dinheiro) => ({ mode: 'index', intersect: false, callbacks: { label: (c) => ` ${c.dataset.label ? c.dataset.label + ': ' : ''}${dinheiro ? moeda(c.raw) : c.raw}` } });
+    const barra = { borderRadius: 4, borderSkipped: 'start', maxBarThickness: 22, categoryPercentage: 0.7, barPercentage: 0.9 };
+    const el = (id) => document_.querySelector('#g-' + id);
+    // barras verticais agrupadas por mês
+    const meses = (id, d, series, dinheiro, empilhado) => el(id) && d && new Chart(el(id), { type: 'bar',
+      data: { labels: d.meses, datasets: series.map(([rotulo, chave, cor]) => ({ label: rotulo, data: d[chave], backgroundColor: cor, ...barra, borderColor: '#fff', borderWidth: empilhado ? { top: 2 } : 0 })) },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { tooltip: dica(dinheiro), legend: { display: series.length > 1 } }, scales: { x: { ...eixoCat, stacked: !!empilhado }, y: { ...eixoValor(dinheiro), stacked: !!empilhado } } } });
+    // ranking horizontal (uma série, cor única)
+    const ranking = (id, lista, dinheiro, cor) => el(id) && lista && lista.length && new Chart(el(id), { type: 'bar',
+      data: { labels: lista.map((x) => x.rotulo), datasets: [{ label: dinheiro ? 'Valor' : 'Quantidade', data: lista.map((x) => x.v), backgroundColor: cor || C[0], ...barra, borderSkipped: 'start' }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: dica(dinheiro) }, scales: { x: eixoValor(dinheiro), y: { ...eixoCat, ticks: { autoSkip: false, maxRotation: 0 } } } } });
+
+    meses('fin12', dados.fin12, [['Receitas', 'receitas', C[0]], ['Despesas', 'despesas', C[2]]], true);
+    meses('com12', dados.com12, [['Proposto', 'proposto', C[1]], ['Aprovado', 'aprovado', C[0]]], true);
+    meses('lic12', dados.lic12, [['Vale a pena', 'vale', C[0]], ['Avaliar', 'avaliar', C[4]]], false, true);
+    meses('cert12', dados.cert12, [['Certificados', 'valores', C[0]]], false);
+    if (dados.fluxo && el('fluxo')) meses('fluxo', { meses: dados.fluxo.rotulos, receber: dados.fluxo.receber, pagar: dados.fluxo.pagar }, [['A receber', 'receber', C[0]], ['A pagar', 'pagar', C[2]]], true);
+    if (dados.funil && el('funil')) new Chart(el('funil'), { type: 'bar',
+      data: { labels: dados.funil.rotulos, datasets: [{ label: 'Empresas', data: dados.funil.valores, backgroundColor: dados.funil.rotulos.map((_, i) => (i === 6 ? CINZA : i === 5 ? '#0E3B29' : C[0])), ...barra }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: dica(false) }, scales: { x: eixoValor(false), y: { ...eixoCat, ticks: { autoSkip: false, maxRotation: 0 } } } } });
+    ranking('areas', dados.areas, true);
+    ranking('orcStatus', dados.orcStatus, false, C[1]);
+    ranking('finCatR', dados.finCatR, true, C[0]);
+    ranking('finCatD', dados.finCatD, true, C[2]);
+    ranking('licMod', dados.licMod, false, C[1]);
+    ranking('laudosTipo', dados.laudosTipo, false, C[0]);
+    ranking('perStatus', dados.perStatus, false, C[3]);
+    if (dados.licArea && el('licArea')) new Chart(el('licArea'), { type: 'bar',
+      data: { labels: dados.licArea.rotulos, datasets: [['Vale a pena', 'vale', C[0]], ['Avaliar', 'avaliar', C[4]], ['Não vale', 'nao', CINZA]].map(([l, k, cor]) => ({ label: l, data: dados.licArea[k], backgroundColor: cor, ...barra, borderColor: '#fff', borderWidth: { right: 2 } })) },
+      options: { indexAxis: 'y', interaction: { mode: 'index', intersect: false }, plugins: { tooltip: dica(false) }, scales: { x: { ...eixoValor(false), stacked: true }, y: { ...eixoCat, stacked: true, ticks: { autoSkip: false, maxRotation: 0 } } } } });
   }
+  // filtro de período do painel: aplica ao trocar
+  document_.querySelectorAll('select[data-auto-envio]').forEach((s) => s.addEventListener('change', () => (s.form.requestSubmit ? s.form.requestSubmit() : s.form.submit())));
 };
 if (!window.SGI_CASCA) document.addEventListener('DOMContentLoaded', () => window.SGI_iniciar(document));
 
