@@ -183,3 +183,11 @@ footer .legal{border-top:1px solid #34413B;margin-top:48px;padding-top:24px;disp
  .area li{grid-template-columns:1fr}
  .area li a{grid-row:auto;grid-column:1}
 }
+
+/* páginas de serviço */
+.abertura.servico .wrap{grid-template-columns:1fr}
+.abertura.servico h1{max-width:16ch}
+.nq{white-space:nowrap}
+.abertura.servico+.secao{padding-top:32px}
+.texto h3{margin:24px 0 6px}
+.areas li h3 a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
