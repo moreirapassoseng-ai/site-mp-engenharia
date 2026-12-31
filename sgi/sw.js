@@ -1,6 +1,6 @@
 // Service worker do app M&P Gestão: guarda só a tela (index.html e ícones) para o app abrir
 // rápido e mostrar um aviso quando estiver sem internet. Dados do sistema nunca ficam em cache.
-const VERSAO = 'sgi-be4acc87da18';
+const VERSAO = 'sgi-ec08a6dac1d5';
 const ARQUIVOS = ['./', 'manifest.webmanifest', 'icone-192.png', 'icone-512.png'];
 
 self.addEventListener('install', (e) => {

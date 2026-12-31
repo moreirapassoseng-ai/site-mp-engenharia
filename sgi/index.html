@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wlr70btxK2gSB+8PRjEsrVBXRzIoOdXKq/H6b5tLpTY=' 'sha256-qnKBpGsr7nLVfYf3EP99TghbbERoGw63lVbdJRPJbqg=' 'sha256-JcVizM+SWJ6fBEsdQxaewj6ofsHK5d5syuFJjZ/FXl0=' 'sha256-sA+m8rm4fYYkEdDyvdiWjsBRaR9wjk+LFcpTzUtcNbI='; style-src 'sha256-tNOfvuWcEF5b8p4rO/YX2aQWXHt4yrLjl7QZRKF9yPE='; img-src 'self' data: blob: https://qandtbqonydzxfofbfhn.supabase.co; media-src https://qandtbqonydzxfofbfhn.supabase.co; connect-src https://qandtbqonydzxfofbfhn.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src blob:; manifest-src 'self'; worker-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-wlr70btxK2gSB+8PRjEsrVBXRzIoOdXKq/H6b5tLpTY=' 'sha256-qnKBpGsr7nLVfYf3EP99TghbbERoGw63lVbdJRPJbqg=' 'sha256-CwXBHCE6vNeqSb1TNmA2lkz/4YhweKeQsUfm6qaf3Fg=' 'sha256-4jPdk/4D5o/3mWcm9Jrn9NbzoVrDFA5dWq1r5h5Lu+4=' 'sha256-vL7MxA8bsErjQOXKxfWAE3wmF49qMNiB+Q04y4CW4x0='; style-src 'sha256-MWfVnZAb/j5yV9XZTjFgmM1AblSHvx691EPrQ1vOgr4='; img-src 'self' data: blob: https://qandtbqonydzxfofbfhn.supabase.co; media-src https://qandtbqonydzxfofbfhn.supabase.co; connect-src https://qandtbqonydzxfofbfhn.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src blob:; manifest-src 'self'; worker-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
 <title>Sistema de Gestão Integrada M&amp;P Engenharia</title>
@@ -167,6 +167,90 @@ details summary{cursor:pointer;margin:.4rem 0;color:#0E3B29}
 .busca-area select { padding: 9px 10px; border: 1px solid #cfd9d3; border-radius: 10px; background: #fff; }
 .tabela tr.sem-resultado td { text-align: center; color: #5b6b63; padding: 18px; }
 
+/* Sala de aula online (EaD) – branco e verde M&P */
+.cabecalho-secao{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:6px}.cabecalho-secao h2{margin:0}.cabecalho-secao .acoes{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.cabecalho-secao form{margin:0}
+.acoes-linha{white-space:nowrap}.acoes-linha form{display:inline;margin:0 0 0 8px}
+.ead-barra{background:var(--verde);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 22px;border-bottom:3px solid var(--verde2)}
+.ead-marca{display:flex;align-items:center;gap:12px;color:#fff}.ead-marca img{height:34px}.ead-marca span{font-size:.9rem;color:#bfe3cf;border-left:1px solid rgba(255,255,255,.25);padding-left:12px}.ead-marca:hover{text-decoration:none}
+.ead-quem{display:flex;align-items:center;gap:14px;font-size:.9rem}.ead-quem form{margin:0}.ead-quem .link{color:#d9eee2}
+.sem-menu .conteudo:has(.ead-barra){padding:0;max-width:none}
+.ead-pagina{max-width:1120px;margin:0 auto;padding:22px 22px 40px}
+.ead-leitura{max-width:820px}
+.ead-capa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:0;border:1px solid var(--borda);border-radius:14px;overflow:hidden;background:#fff;margin-bottom:18px}
+.ead-capa-img{width:100%;height:100%;min-height:220px;object-fit:cover;background:var(--verde3);display:block}
+.ead-capa-texto{padding:22px 26px}.ead-capa-texto h1{font-size:1.45rem;margin:.2rem 0 .5rem}.ead-capa-texto p{margin:0 0 12px;color:#3a4741}
+.ead-kicker{font-size:.8rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--verde2)!important}
+.ead-barra-prog{height:8px;background:var(--verde3);border-radius:99px;overflow:hidden;margin:6px 0 4px}.ead-barra-prog span{display:block;height:100%;width:0;background:var(--verde2);border-radius:99px;transition:width .4s}
+.ead-grade{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:start}
+.ead-lado{display:flex;flex-direction:column;gap:14px}.ead-lado .cartao{margin:0}
+.ead-modulos{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.ead-modulos li{display:flex;gap:12px;align-items:flex-start;padding:10px 8px;border-radius:10px}.ead-modulos li:hover{background:#f6faf7}
+.ead-modulos li small{display:block;color:var(--cinza)}
+.ead-num{flex:0 0 30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.9rem;border:2px solid var(--borda);color:var(--cinza);background:#fff}
+.ead-modulos .aberto .ead-num{border-color:var(--verde2);color:var(--verde2)}.ead-modulos .feito .ead-num{background:var(--verde2);border-color:var(--verde2);color:#fff}
+.ead-modulos .travado{opacity:.6}
+.ead-ok{color:#1e7a4f;font-weight:600}.ead-alerta{color:var(--alerta);font-weight:600}
+.ead-trilha{font-size:.88rem;color:var(--cinza);margin-bottom:10px}
+.ead-licao{font-size:1.04rem;line-height:1.65;margin:14px 0 22px}.ead-licao h3,.ead-licao h4,.ead-licao h5{color:var(--verde);font-size:1.12rem;margin:1.6rem 0 .5rem}.ead-licao li{margin:.25rem 0}
+.ead-licao figure{margin:18px 0;border:1px solid var(--borda);border-radius:12px;overflow:hidden;background:#fff}
+.ead-licao figure img,.ead-licao figure video{display:block;width:100%;height:auto;background:var(--verde3)}
+.ead-licao figure.ead-fig svg{display:block;width:100%;height:auto;padding:12px}
+.ead-licao figcaption{font-size:.86rem;color:var(--cinza);padding:8px 14px;border-top:1px solid var(--borda);background:#fafcfb}
+.ead-aviso{border-left:4px solid var(--verde2);background:var(--verde3);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0}.ead-aviso strong{color:var(--verde);margin-right:4px}
+.ead-aviso-alerta{border-left-color:#d08a00;background:#fff6e5}.ead-aviso-alerta strong{color:#8a5a00}
+.ead-rodape-modulo{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;position:sticky;bottom:10px;box-shadow:0 6px 24px rgba(14,59,41,.12)}.ead-rodape-modulo>div{flex:1 1 280px}.ead-rodape-modulo form{margin:0}
+.ead-questao{border:1px solid var(--borda);border-radius:12px;padding:14px 16px 10px;margin:0 0 14px;background:#fff}
+.ead-questao legend{float:left;width:100%;font-weight:600;font-size:1rem;color:var(--texto);padding:0;margin:0 0 8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}.ead-questao legend~label:first-of-type{clear:both}
+.ead-qnum{background:var(--verde);color:#fff;border-radius:6px;padding:1px 8px;font-size:.85rem}
+.ead-alt{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:8px;cursor:pointer;font-weight:400}.ead-alt:hover{background:#f3f8f5}.ead-alt input{margin-top:4px;width:auto}
+.ead-resultado{text-align:center;padding:34px 24px}.ead-resultado.ok{border-top:5px solid var(--verde2)}.ead-resultado.nao{border-top:5px solid #d08a00}
+.ead-nota{font-size:3rem;font-weight:800;color:var(--verde);margin:.2rem 0}
+@media (max-width:820px){.ead-capa,.ead-grade{grid-template-columns:1fr}.ead-capa-img{min-height:160px;max-height:220px}.ead-pagina{padding:16px 14px 30px}.ead-marca span{display:none}}
+/* Questionários psicossociais (público) e painel */
+.q-pagina{max-width:860px;margin:0 auto}
+.q-cartao h1{color:var(--verde);margin-top:0}
+.q-termo{padding-left:20px;line-height:1.55}.q-termo li{margin-bottom:6px}
+.q-opcao{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid #dfe6e2;border-radius:10px;margin:8px 0;cursor:pointer;font-weight:400}
+.q-opcao input{margin-top:4px;width:auto}.q-opcao:has(input:checked){border-color:var(--verde2);background:#f1f8f4}
+.q-aceite,.formulario .q-aceite{display:flex;flex-direction:row;gap:8px;align-items:center;justify-content:flex-start;text-align:left;font-weight:400;margin:12px 0}.q-aceite input{width:auto}
+.q-item{border:1px solid #e3e9e6;border-radius:10px;padding:12px 14px 10px;margin:12px 0;background:#fff}
+.q-item legend{float:left;width:100%;padding:0;margin-bottom:10px;font-weight:600;color:#1d2a24;line-height:1.4}
+.q-item legend+*{clear:both}
+.q-num{color:var(--verde2)}
+.q-escala{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.q-escala label{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;font-size:.8rem;font-weight:400;padding:8px 4px;border:1px solid #dfe6e2;border-radius:8px;cursor:pointer;margin:0}
+.q-escala input{width:auto;margin:0}.q-escala label:has(input:checked){background:var(--verde);border-color:var(--verde);color:#fff}
+.q-falta{border-color:var(--erro);background:#fff6f5}
+.q-dim{margin:22px 0 4px;color:var(--verde);font-size:1rem}
+.q-fim{text-align:center;padding:40px 24px}
+.q-links{display:grid;gap:14px}
+.q-link{display:flex;gap:16px;align-items:flex-start;border:1px solid #e3e9e6;border-radius:12px;padding:14px}
+.q-link h3{margin:0 0 4px}.q-link img{border:1px solid #e3e9e6;border-radius:8px;flex:none}.q-link>div{flex:1;min-width:0}
+.q-url{width:100%;font-size:.82rem;margin:6px 0;color:#36433d;background:#f6f8f7}
+.q-barra{height:6px;background:#edf1ef;border-radius:99px;overflow:hidden;margin-top:4px;max-width:160px}
+.q-barra span{display:block;height:100%;width:0;background:var(--verde2)}.q-barra span.erro{background:var(--erro)}.q-barra span.alerta{background:var(--alerta)}
+.q-minuta{border:1px solid #e3e9e6;border-radius:10px;padding:10px 20px;background:#fcfdfc;max-height:640px;overflow:auto}
+.q-editor{font-family:ui-monospace,Consolas,monospace;font-size:.82rem;width:100%}
+.q-validar{border-top:1px solid #e3e9e6;margin-top:18px;padding-top:6px}
+.lista-simples{padding-left:18px;line-height:1.5}.lista-simples li{margin-bottom:8px}
+@media (max-width:640px){.q-escala{grid-template-columns:1fr}.q-escala label{flex-direction:row;justify-content:flex-start;text-align:left;padding:10px}.q-link{flex-direction:column}}
+/* Projetos de engenharia */
+.span3{grid-column:1/-1}.formulario label small{color:var(--cinza);font-size:.78rem}
+.prj-tipos{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px;margin-bottom:16px}
+.formulario .prj-tipo{flex-direction:row;gap:10px;align-items:flex-start;border:1px solid var(--borda);border-radius:var(--raio);padding:12px;margin:0;cursor:pointer}.prj-tipo:has(input:checked){border-color:var(--verde2);background:var(--verde3)}.prj-tipo input{width:auto;margin-top:3px}.prj-tipo span{display:flex;flex-direction:column;gap:2px;color:var(--texto)}
+.prj-sub{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}.prj-sub a{padding:6px 12px;border:1px solid var(--borda);border-radius:20px;font-size:.88rem;color:var(--texto)}.prj-sub a.ativo{background:var(--verde);border-color:var(--verde);color:#fff}
+.prj-campos{border:0;padding:0;margin:0;min-width:0}
+.prj-pavs{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.prj-pavs form{margin-bottom:14px}.prj-pavs input{width:auto}
+.prj-topo{display:grid;grid-template-columns:1.2fr .6fr 1.6fr 1.2fr;gap:12px}
+.prj-ferramentas{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.prj-ferramentas .ativo{background:var(--verde);color:#fff;border-color:var(--verde)}.formulario .prj-ferramentas label{margin:0 6px 0 0}.prj-sep{width:1px;height:22px;background:var(--borda)}
+.prj-area{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;align-items:start}
+.prj-tela{border:1px solid var(--borda);border-radius:var(--raio);background:#fbfcfb;height:min(72vh,760px);overflow:hidden}.prj-tela svg{display:block;width:100%;height:100%;touch-action:none;user-select:none}
+.prj-tela.cruz svg{cursor:crosshair}.prj-tela .amb{cursor:pointer}.prj-tela [data-g]{cursor:move}
+.prj-lado{padding:14px;margin:0;max-height:min(72vh,760px);overflow:auto}.prj-lado ul{list-style:none;margin:0;padding:0}.prj-lado li{border-top:1px solid var(--borda);padding:6px 0;display:flex;justify-content:space-between;gap:8px}
+.prj-equip{display:grid;grid-template-columns:1fr 76px 26px;gap:4px;margin-bottom:4px}.prj-equip select,.prj-equip input{padding:4px;font-size:.82rem;min-width:0}
+.prj-salvar{margin-top:12px}.prj-conf{display:flex;gap:6px;margin:0;align-items:center}.prj-conf input{min-width:150px;padding:5px 7px;font-size:.85rem}
+@media (max-width:900px){.prj-area{grid-template-columns:1fr}.prj-topo{grid-template-columns:1fr 1fr}.prj-tela{height:60vh}.prj-lado{max-height:none}.prj-conf{flex-direction:column;align-items:stretch}}
+
 body{padding-top:env(safe-area-inset-top)}.sgi-instalar{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:50;box-shadow:0 4px 14px rgba(0,0,0,.2)}.sgi-dica-ios{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;background:#0E3B29;color:#fff;padding:12px 40px 12px 14px;border-radius:12px;font-size:.9rem;box-shadow:0 4px 14px rgba(0,0,0,.25)}.sgi-dica-ios button{position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:1.3rem;cursor:pointer}
 body.ocupado{cursor:progress}body.ocupado::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;background:#2E9E6B;z-index:99;animation:sgi-barra 1s linear infinite}@keyframes sgi-barra{from{transform:translateX(-100%)}to{transform:translateX(100%)}}.sgi-visor{position:fixed;inset:0;z-index:100;background:rgba(14,59,41,.85);display:flex;flex-direction:column}.sgi-visor-barra{display:flex;gap:8px;align-items:center;padding:8px 12px;background:#0E3B29;color:#fff}.sgi-visor-barra span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sgi-visor iframe{flex:1;border:0;background:#fff}</style>
 </head>
@@ -189,6 +273,171 @@ body.ocupado{cursor:progress}body.ocupado::before{content:"";position:fixed;top:
 //# sourceMappingURL=chart.umd.min.js.map
 </script>
 <script>'use strict';
+// Editor da planta baixa dos projetos: escala, ambientes, portas, quadro, medidor, postes e pontos arrastáveis.
+// Tudo em metros, y para baixo. O desenho técnico vem calculado do servidor (primitivas l, c, t).
+window.SGI_projetos = function (raiz) {
+  const form = raiz.querySelector('#prj-editor'); if (!form) return;
+  const NS = 'http://www.w3.org/2000/svg'; const E = JSON.parse(form.dataset.estado); const AMB = JSON.parse(form.dataset.ambientes); const EQ = JSON.parse(form.dataset.equipamentos); const pode = form.dataset.editar === '1';
+  const q = (n) => form.querySelector(`[data-prj="${n}"]`); const campo = (n) => form.querySelector(`input[name="${n}"]`); const G = { ambientes: [], portas: [], postes: [], ajustes: {}, ...E.g }; let fundo = E.fundo; const tela = q('tela'); const lado = q('lado'); const dica = q('dica');
+  const num = (s) => { s = String(s || '').trim(); if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.'); const x = Number(s); return Number.isFinite(x) ? x : 0; }; const br = (v, c = 2) => v.toLocaleString('pt-BR', { maximumFractionDigits: c });
+  const area = (p) => Math.abs(p.reduce((s, a, i) => { const b = p[(i + 1) % p.length]; return s + a[0] * b[1] - b[0] * a[1]; }, 0)) / 2; const novoId = (k) => k + Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36);
+  let ferramenta = 'mover'; let sel = null; let pts = []; let cursor = null; let arrasto = null; const hist = []; let sujo = false;
+  const el = (n, a, pai) => { const e = document.createElementNS(NS, n); for (const k in a) if (a[k] !== undefined) e.setAttribute(k, a[k]); if (pai) pai.appendChild(e); return e; };
+  const svg = el('svg', { role: 'img', 'aria-label': 'Planta do pavimento' }, tela); const cam = {}; ['fundo', 'amb', 'proj', 'marca', 'tmp'].forEach((k) => { cam[k] = el('g', {}, svg); });
+  let vb = { x: 0, y: 0, w: 20, h: 14 }; const aplicar = () => svg.setAttribute('viewBox', `${vb.x} ${vb.y} ${vb.w} ${vb.h}`); const px = () => { const r = svg.getBoundingClientRect(); return Math.max(vb.w / (r.width || 800), vb.h / (r.height || 500)); };
+  function ajustarVista() {
+    let x0 = Infinity; let y0 = Infinity; let x1 = -Infinity; let y1 = -Infinity; const e = (x, y) => { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); };
+    G.ambientes.forEach((a) => a.pontos.forEach((p) => e(p[0], p[1]))); (G.contorno || []).forEach((p) => e(p[0], p[1])); [...G.postes, ...G.portas, G.qd, G.medidor].filter(Boolean).forEach((p) => e(p.x, p.y));
+    if (fundo && fundo.tipo === 'imagem' && (!fundo.calibrado || x0 === Infinity)) { e(0, 0); e(fundo.w * fundo.mpp, fundo.h * fundo.mpp); } if (fundo && fundo.vetores) fundo.vetores.forEach((l) => { for (let i = 0; i < l.length; i += 2) e(l[i], l[i + 1]); });
+    if (x0 === Infinity) { x0 = 0; y0 = 0; x1 = 12; y1 = 8; } const m = Math.max(x1 - x0, y1 - y0) * 0.08 + 0.5; vb = { x: x0 - m, y: y0 - m, w: x1 - x0 + 2 * m, h: y1 - y0 + 2 * m }; aplicar();
+  }
+  const zoom = (k, c) => { const o = c || [vb.x + vb.w / 2, vb.y + vb.h / 2]; const w = Math.min(20000, Math.max(0.5, vb.w * k)); k = w / vb.w; vb = { x: o[0] - (o[0] - vb.x) * k, y: o[1] - (o[1] - vb.y) * k, w, h: vb.h * k }; aplicar(); desenhar(); };
+  const naTela = (ev) => { const p = new DOMPoint(ev.clientX, ev.clientY).matrixTransform(svg.getScreenCTM().inverse()); return [p.x, p.y]; };
+  const marcar = () => { sujo = true; if (q('sujo')) q('sujo').textContent = 'Alterações não salvas'; }; const guardar = () => { hist.push(JSON.stringify(G)); if (hist.length > 60) hist.shift(); marcar(); };
+
+  function pintarFundo() {
+    cam.fundo.replaceChildren(); if (!fundo) return;
+    if (fundo.tipo === 'imagem') { const i = el('image', { x: 0, y: 0, width: fundo.w * fundo.mpp, height: fundo.h * fundo.mpp, opacity: 0.6, preserveAspectRatio: 'none' }, cam.fundo); i.setAttribute('href', fundo.url); } else { let d = ''; for (const l of fundo.vetores) { d += `M${l[0]} ${l[1]}`; for (let i = 2; i < l.length; i += 2) d += `L${l[i]} ${l[i + 1]}`; } el('path', { d, fill: 'none', stroke: '#9aa5a0', 'stroke-width': 1, 'vector-effect': 'non-scaling-stroke' }, cam.fundo); }
+  }
+  function pintarProjeto() {
+    cam.proj.replaceChildren(); const mm = 0.04; const grupos = {};
+    for (const p of E.sobre || []) {
+      let pai = cam.proj; if (p.g) { if (!grupos[p.g]) grupos[p.g] = el('g', { 'data-g': p.g }, cam.proj); pai = grupos[p.g]; } const cor = p.cor || '#111';
+      if (p.k === 'l') { const s = []; for (let i = 0; i < p.p.length; i += 2) s.push(`${p.p[i]},${p.p[i + 1]}`); el('polyline', { points: s.join(' '), fill: p.f === 'cheio' ? cor : 'none', stroke: cor, 'stroke-width': (p.w || 0.25) * mm, 'stroke-dasharray': p.d ? `${2.2 * mm} ${1.2 * mm}` : undefined }, pai); }
+      else if (p.k === 'c') el('circle', { cx: p.x, cy: p.y, r: p.r, fill: p.f === 'cheio' ? cor : '#fff', 'fill-opacity': p.f === 'cheio' ? 1 : 0.6, stroke: cor, 'stroke-width': (p.w || 0.25) * mm }, pai);
+      else if (p.k === 't' && p.s) { const t = el('text', { x: p.x, y: p.y, 'font-size': (p.h * mm) / 0.718, 'font-family': 'Arial,sans-serif', fill: p.claro && !p.neutro ? '#fff' : cor, 'text-anchor': p.a === 'c' ? 'middle' : p.a === 'd' ? 'end' : 'start', transform: p.rot ? `rotate(${(p.rot * 180) / Math.PI} ${p.x} ${p.y})` : undefined }, pai); t.textContent = p.s; }
+    }
+    Object.values(grupos).forEach((g) => { const b = g.getBBox(); el('rect', { x: b.x, y: b.y, width: b.width, height: b.height, fill: '#fff', 'fill-opacity': 0 }, g); });
+  }
+  const icone = (p, cor, letra, dados) => { const r = 7 * px(); const g = el('g', { ...dados, 'data-g': undefined }, cam.marca); el('circle', { cx: p.x, cy: p.y, r, fill: '#fff', stroke: cor, 'stroke-width': 2, 'vector-effect': 'non-scaling-stroke' }, g); const t = el('text', { x: p.x, y: p.y + r * 0.42, 'font-size': r * 1.2, 'text-anchor': 'middle', 'font-family': 'Arial', fill: cor }, g); t.textContent = letra; return g; };
+  function desenhar() {
+    const k = px(); cam.amb.replaceChildren(); cam.marca.replaceChildren(); cam.tmp.replaceChildren();
+    G.ambientes.forEach((a) => {
+      const s = sel === a.id; el('polygon', { points: a.pontos.map((p) => p.join(',')).join(' '), class: 'amb', 'data-amb': a.id, fill: s ? '#2E9E6B' : '#0E3B29', 'fill-opacity': s ? 0.18 : 0.05, stroke: s ? '#2E9E6B' : '#0E3B29', 'stroke-width': s ? 2.5 : 1.5, 'vector-effect': 'non-scaling-stroke' }, cam.amb);
+      const xs = a.pontos.map((p) => p[0]); const ys = a.pontos.map((p) => p[1]); const cx = (Math.min(...xs) + Math.max(...xs)) / 2; const cy = Math.min(...ys) + 14 * k; const t = el('text', { x: cx, y: cy, 'font-size': 11 * k, 'text-anchor': 'middle', 'font-family': 'Arial', fill: '#0E3B29', 'pointer-events': 'none' }, cam.amb); t.textContent = `${a.nome} ${br(area(a.pontos))} m²`;
+      if (s && pode) a.pontos.forEach((p, i) => el('rect', { x: p[0] - 5 * k, y: p[1] - 5 * k, width: 10 * k, height: 10 * k, fill: '#fff', stroke: '#2E9E6B', 'stroke-width': 2, 'vector-effect': 'non-scaling-stroke', 'data-v': i }, cam.marca));
+    });
+    if (G.contorno) el('polygon', { points: G.contorno.map((p) => p.join(',')).join(' '), fill: 'none', stroke: '#b3261e', 'stroke-width': 2, 'stroke-dasharray': `${8 * k} ${5 * k}`, 'pointer-events': 'none' }, cam.amb).setAttribute('stroke-width', 2 * k);
+    G.portas.forEach((p) => icone(p, p.saida ? '#1b7f3b' : '#6b7570', p.saida ? 'S' : 'P', { 'data-o': 'portas', 'data-id': p.id })); G.postes.forEach((p) => { icone(p, '#1f5fa8', '', { 'data-o': 'postes', 'data-id': p.id }); const t = el('text', { x: p.x, y: p.y - 10 * k, 'font-size': 11 * k, 'text-anchor': 'middle', 'font-family': 'Arial', fill: '#1f5fa8' }, cam.marca); t.textContent = p.nome; });
+    if (G.qd) icone(G.qd, '#b3261e', 'Q', { 'data-o': 'qd' }); if (G.medidor) icone(G.medidor, '#b3261e', 'M', { 'data-o': 'medidor' });
+    if (pts.length) { const v = cursor ? [...pts, cursor] : pts; let lista = v; if (ferramenta === 'ret' && cursor) lista = [pts[0], [cursor[0], pts[0][1]], cursor, [pts[0][0], cursor[1]], pts[0]]; el('polyline', { points: lista.map((p) => p.join(',')).join(' '), fill: 'none', stroke: '#b36b00', 'stroke-width': 2 * k }, cam.tmp); pts.forEach((p) => el('circle', { cx: p[0], cy: p[1], r: 4 * k, fill: '#b36b00' }, cam.tmp));
+      if (cursor && ferramenta !== 'escala') { const a = ferramenta === 'ret' ? `${br(Math.abs(cursor[0] - pts[0][0]))} x ${br(Math.abs(cursor[1] - pts[0][1]))} m` : `${br(Math.hypot(cursor[0] - pts[pts.length - 1][0], cursor[1] - pts[pts.length - 1][1]))} m`; const t = el('text', { x: cursor[0] + 12 * k, y: cursor[1] - 10 * k, 'font-size': 13 * k, 'font-family': 'Arial', 'font-weight': 700, fill: '#b36b00' }, cam.tmp); t.textContent = a; } }
+    cam.fundo.style.display = q('ver-fundo').checked ? '' : 'none'; cam.amb.style.display = q('ver-amb').checked ? '' : 'none'; cam.proj.style.display = q('ver-proj').checked ? '' : 'none';
+  }
+  // encaixe: cantos já marcados, vértices do DXF, e alinhamento na horizontal e na vertical
+  const vertices = []; if (fundo && fundo.vetores) fundo.vetores.forEach((l) => { for (let i = 0; i < l.length; i += 2) if (vertices.length < 60000) vertices.push([l[i], l[i + 1]]); });
+  function encaixar(p, ultimo) {
+    const t = 9 * px(); let m = null; let d = t; const ver = (v) => { const x = Math.hypot(v[0] - p[0], v[1] - p[1]); if (x < d) { d = x; m = v; } }; G.ambientes.forEach((a) => a.pontos.forEach(ver)); pts.forEach(ver); vertices.forEach(ver); if (m) return [m[0], m[1]]; const r = p.slice();
+    if (ultimo) { if (Math.abs(p[0] - ultimo[0]) < t) r[0] = ultimo[0]; if (Math.abs(p[1] - ultimo[1]) < t) r[1] = ultimo[1]; } let ax = t * 0.7; let ay = t * 0.7; G.ambientes.forEach((a) => a.pontos.forEach((v) => { if (Math.abs(v[0] - p[0]) < ax) { ax = Math.abs(v[0] - p[0]); r[0] = v[0]; } if (Math.abs(v[1] - p[1]) < ay) { ay = Math.abs(v[1] - p[1]); r[1] = v[1]; } })); return r.map((v) => Math.round(v * 1000) / 1000);
+  }
+  const naParede = (p) => { let m = p; let d = Math.max(0.6, 12 * px()); G.ambientes.forEach((a) => a.pontos.forEach((u, i) => { const v = a.pontos[(i + 1) % a.pontos.length]; const dx = v[0] - u[0]; const dy = v[1] - u[1]; const l = dx * dx + dy * dy; if (!l) return; const t = Math.max(0, Math.min(1, ((p[0] - u[0]) * dx + (p[1] - u[1]) * dy) / l)); const z = [u[0] + t * dx, u[1] + t * dy]; const x = Math.hypot(z[0] - p[0], z[1] - p[1]); if (x < d) { d = x; m = z; } })); return m; };
+  const DICAS = { mover: 'Clique num ambiente para editar. Arraste os pontos do projeto para mudar de lugar.', escala: 'Clique em dois pontos de distância conhecida, como uma parede cotada.', ret: 'Clique em dois cantos opostos do ambiente.', pol: 'Clique em cada canto. Feche clicando no primeiro ponto ou com duplo clique.', porta: 'Clique na parede onde fica a porta.', saida: 'Clique na porta que leva para fora ou para a escada.', qd: 'Clique na parede do quadro de distribuição.', medidor: 'Clique no local do padrão de entrada.', contorno: 'Clique nos cantos da cobertura ou do terreno e feche no primeiro ponto.', poste: 'Clique no local de cada poste, na ordem da rede.' };
+  function usar(f) { if (fundo && !fundo.calibrado && !['mover', 'escala'].includes(f)) { window.alert('Calibre a escala da planta antes de marcar.'); f = 'escala'; } ferramenta = f; pts = []; cursor = null; form.querySelectorAll('[data-ferramenta]').forEach((b) => { b.classList.toggle('ativo', b.dataset.ferramenta === f); b.setAttribute('aria-pressed', String(b.dataset.ferramenta === f)); }); tela.classList.toggle('cruz', f !== 'mover'); dica.textContent = pode ? DICAS[f] : ''; desenhar(); }
+  const novoAmbiente = (pontos, nome) => { if (area(pontos) < 0.2) return; guardar(); const a = { id: novoId('a'), nome: nome || `Ambiente ${G.ambientes.length + 1}`, tipo: 'sala', pontos, equipamentos: [] }; G.ambientes.push(a); sel = a.id; painel(); const i = lado.querySelector('input'); if (i) { i.focus(); i.select(); } };
+  function escalar(k) { const f = (p) => { p[0] *= k; p[1] *= k; }; const o = (p) => { if (p) { p.x *= k; p.y *= k; } }; G.ambientes.forEach((a) => a.pontos.forEach(f)); (G.contorno || []).forEach(f); G.portas.forEach(o); G.postes.forEach(o); o(G.qd); o(G.medidor); Object.values(G.ajustes).forEach(f); if (fundo.tipo === 'imagem') fundo.mpp *= k; else fundo.vetores.forEach((l) => { for (let i = 0; i < l.length; i++) l[i] *= k; }); vertices.forEach(f); }
+  function calibrar(real) { const m = Math.hypot(pts[1][0] - pts[0][0], pts[1][1] - pts[0][1]); if (!(real > 0) || !(m > 0)) return; hist.length = 0; escalar(real / m); fundo.calibrado = true; fundo.mudou = true; E.sobre = []; marcar(); pintarFundo(); pintarProjeto(); ajustarVista(); usar('ret'); painel(); }
+  function fechar() { if (pts.length > 2) { if (ferramenta === 'pol') novoAmbiente(pts.slice()); else { guardar(); G.contorno = pts.slice(); } } pts = []; cursor = null; desenhar(); }
+  function clicar(p) {
+    if (ferramenta === 'escala') { pts.push(p); if (pts.length === 2) { desenhar(); painelEscala(); } } else if (ferramenta === 'ret') { p = encaixar(p); if (!pts.length) pts = [p]; else { const a = pts[0]; pts = []; const x0 = Math.min(a[0], p[0]); const x1 = Math.max(a[0], p[0]); const y0 = Math.min(a[1], p[1]); const y1 = Math.max(a[1], p[1]); novoAmbiente([[x0, y0], [x1, y0], [x1, y1], [x0, y1]]); } } else if (ferramenta === 'pol' || ferramenta === 'contorno') { p = encaixar(p, pts[pts.length - 1]); if (pts.length > 2 && Math.hypot(p[0] - pts[0][0], p[1] - pts[0][1]) < 10 * px()) return fechar(); const u = pts[pts.length - 1]; if (!u || Math.hypot(u[0] - p[0], u[1] - p[1]) > 0.01) pts.push(p); }
+    else if (ferramenta === 'poste') { guardar(); G.postes.push({ x: p[0], y: p[1], id: novoId('t'), nome: `P${G.postes.length + 1}` }); painel(); } else if (ferramenta !== 'mover') { guardar(); const z = ferramenta === 'medidor' ? p : naParede(p); const o = { x: z[0], y: z[1] }; if (ferramenta === 'porta' || ferramenta === 'saida') G.portas.push({ ...o, id: novoId('p'), ...(ferramenta === 'saida' ? { saida: 1 } : {}) }); else G[ferramenta] = o; painel(); }
+    desenhar(); return undefined;
+  }
+  svg.addEventListener('pointerdown', (ev) => {
+    if (ev.button > 1) return; const p = naTela(ev); const t = ev.target; try { svg.setPointerCapture(ev.pointerId); } catch { /* ponteiro já solto */ }
+    if (ferramenta !== 'mover' || !pode) { arrasto = { tipo: 'vista', cx: ev.clientX, cy: ev.clientY, vb: { ...vb }, clique: ev.button === 0 }; if (ev.button === 0 && pode) arrasto.alvo = p; return; }
+    const v = t.closest('[data-v]'); const g = t.closest('[data-g]'); const o = t.closest('[data-o]'); const a = t.closest('[data-amb]');
+    if (v) arrasto = { tipo: 'vertice', i: Number(v.dataset.v), a: G.ambientes.find((x) => x.id === sel) }; else if (o) arrasto = { tipo: 'objeto', o: ['qd', 'medidor'].includes(o.dataset.o) ? G[o.dataset.o] : G[o.dataset.o].find((x) => x.id === o.dataset.id), cam: o.dataset.o }; else if (g) arrasto = { tipo: 'ponto', g, ini: p }; else arrasto = { tipo: 'vista', cx: ev.clientX, cy: ev.clientY, vb: { ...vb }, amb: a && a.dataset.amb, clique: true };
+    arrasto.ini = p;
+  });
+  svg.addEventListener('pointermove', (ev) => {
+    const p = naTela(ev); if (!arrasto) { if (pts.length && !(ferramenta === 'escala' && pts.length > 1)) { cursor = ferramenta === 'escala' ? p : encaixar(p, ferramenta === 'ret' ? null : pts[pts.length - 1]); desenhar(); } return; }
+    if (arrasto.tipo === 'vista') { if (Math.hypot(ev.clientX - arrasto.cx, ev.clientY - arrasto.cy) > 5) arrasto.andou = true; if (arrasto.andou) { const k = px(); vb.x = arrasto.vb.x - (ev.clientX - arrasto.cx) * k; vb.y = arrasto.vb.y - (ev.clientY - arrasto.cy) * k; aplicar(); } return; }
+    if (!arrasto.andou && Math.hypot(p[0] - arrasto.ini[0], p[1] - arrasto.ini[1]) < 3 * px()) return; if (!arrasto.andou) { guardar(); arrasto.andou = true; }
+    if (arrasto.tipo === 'vertice') { arrasto.a.pontos[arrasto.i] = [1e9, 1e9]; arrasto.a.pontos[arrasto.i] = encaixar(p); desenhar(); } else if (arrasto.tipo === 'objeto') { const z = arrasto.cam === 'portas' || arrasto.cam === 'qd' ? naParede(p) : p; arrasto.o.x = z[0]; arrasto.o.y = z[1]; desenhar(); } else arrasto.g.setAttribute('transform', `translate(${p[0] - arrasto.ini[0]} ${p[1] - arrasto.ini[1]})`);
+  });
+  svg.addEventListener('pointerup', (ev) => {
+    const a = arrasto; arrasto = null; if (!a) return; const p = naTela(ev);
+    if (a.tipo === 'vista') { if (a.andou) { desenhar(); return; } if (a.alvo) clicar(a.alvo); else if (pode) { sel = a.amb || null; painel(); desenhar(); } return; }
+    if (a.tipo === 'ponto' && a.andou) { G.ajustes[a.g.dataset.g] = p; if (a.g.dataset.g === 'QD') { const z = naParede(p); G.qd = { x: z[0], y: z[1] }; delete G.ajustes.QD; } dica.textContent = 'Salve para refazer eletrodutos e circuitos com a nova posição.'; } else if (a.tipo === 'objeto' && !a.andou) painelObjeto(a); else painel();
+  });
+  svg.addEventListener('dblclick', (ev) => { ev.preventDefault(); if (pts.length > 2) fechar(); }); svg.addEventListener('wheel', (ev) => { ev.preventDefault(); zoom(ev.deltaY > 0 ? 1.18 : 1 / 1.18, naTela(ev)); }, { passive: false });
+  svg.setAttribute('tabindex', '0'); svg.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') { pts = []; cursor = null; desenhar(); } if (ev.key === 'Enter' && pts.length > 2) { ev.preventDefault(); fechar(); } });
+
+  const no = (tag, props, ...filhos) => { const e = document.createElement(tag); Object.assign(e, props || {}); e.append(...filhos.filter((x) => x != null)); return e; }; const rot = (t, c) => no('label', {}, t, c); const botao = (t, f, cl) => { const b = no('button', { type: 'button', className: 'botao pequeno ' + (cl || ''), textContent: t }); b.addEventListener('click', f); return b; };
+  function painelEscala() { const i = no('input', { inputMode: 'decimal', placeholder: 'Ex.: 3,50' }); const ok = () => { if (!(num(i.value) > 0)) { i.focus(); return; } calibrar(num(i.value)); }; i.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); ok(); } }); lado.replaceChildren(no('h2', { textContent: 'Escala da planta' }), rot('Distância real entre os dois pontos (m)', i), botao('Aplicar escala', ok, 'primario'), ' ', botao('Marcar de novo', () => usar('escala'))); i.focus(); }
+  function painelObjeto(a) { const o = a.o; const tirar = () => { guardar(); if (Array.isArray(G[a.cam])) G[a.cam] = G[a.cam].filter((x) => x !== o); else delete G[a.cam]; painel(); desenhar(); }; const f = [no('h2', { textContent: { portas: 'Porta', postes: 'Poste', qd: 'Quadro de distribuição', medidor: 'Medidor' }[a.cam] })]; if (a.cam === 'portas') { const c = no('input', { type: 'checkbox', checked: Boolean(o.saida) }); c.addEventListener('change', () => { guardar(); if (c.checked) o.saida = 1; else delete o.saida; desenhar(); }); f.push(no('label', { className: 'check' }, c, ' É saída (para fora ou escada)')); } if (a.cam === 'postes') { const i = no('input', { value: o.nome, maxLength: 20 }); i.addEventListener('input', () => { o.nome = i.value; marcar(); desenhar(); }); f.push(rot('Nome, igual ao do levantamento', i)); } f.push(no('p', {}, botao('Remover', tirar, 'perigo'))); lado.replaceChildren(...f); }
+  function painel() {
+    const a = G.ambientes.find((x) => x.id === sel);
+    if (!a) {
+      const ul = no('ul', {}); G.ambientes.forEach((x) => { const b = no('button', { type: 'button', className: 'link', textContent: x.nome }); b.addEventListener('click', () => { sel = x.id; painel(); desenhar(); }); ul.append(no('li', {}, b, no('small', { textContent: `${br(area(x.pontos))} m²` }))); }); const tot = G.ambientes.reduce((s, x) => s + area(x.pontos), 0);
+      lado.replaceChildren(no('h2', { textContent: 'Ambientes' }), G.ambientes.length ? ul : no('p', { className: 'nota', textContent: fundo && !fundo.calibrado ? 'Primeiro calibre a escala da planta.' : 'Marque cada ambiente sobre a planta ou informe as medidas.' }), G.ambientes.length ? no('p', {}, no('strong', { textContent: `Total: ${br(tot)} m²` })) : ''); if (G.contorno && pode) lado.append(botao('Remover contorno', () => { guardar(); delete G.contorno; painel(); desenhar(); })); return;
+    }
+    const inp = (r, k, tipo) => { const i = no('input', { value: a[k] == null ? '' : String(a[k]).replace('.', ','), disabled: !pode }); if (tipo) i.inputMode = 'decimal'; i.addEventListener('input', () => { a[k] = tipo ? num(i.value) || undefined : i.value; marcar(); desenhar(); }); return rot(r, i); };
+    const s = no('select', { disabled: !pode }); Object.entries(AMB).forEach(([k, n]) => s.append(no('option', { value: k, textContent: n, selected: k === a.tipo }))); s.addEventListener('change', () => { guardar(); if (/^Ambiente \d+$/.test(a.nome)) { a.nome = AMB[s.value].split(' / ')[0]; } a.tipo = s.value; painel(); desenhar(); });
+    const eq = no('div', {}); (a.equipamentos = a.equipamentos || []).forEach((e, i) => { const se = no('select', { disabled: !pode }); se.setAttribute('aria-label', 'Equipamento'); Object.entries(EQ).forEach(([k, n]) => se.append(no('option', { value: k, textContent: n[0], selected: k === e.tipo }))); se.addEventListener('change', () => { guardar(); e.tipo = se.value; e.w = EQ[se.value][1]; painel(); }); const w = no('input', { value: e.w || EQ[e.tipo][1], inputMode: 'numeric', title: 'Potência (W)', disabled: !pode }); w.setAttribute('aria-label', 'Potência em watts'); w.addEventListener('input', () => { e.w = num(w.value) || undefined; marcar(); }); eq.append(no('div', { className: 'prj-equip' }, se, w, pode ? botao('×', () => { guardar(); a.equipamentos.splice(i, 1); painel(); }) : '')); });
+    lado.replaceChildren(no('h2', { textContent: a.nome }), inp('Nome', 'nome'), rot('Tipo', s), inp('Pé-direito (m), se diferente', 'pd', 1), inp('Luminárias (vazio: automático)', 'n_luz', 1), inp('Tomadas (vazio: automático)', 'n_tug', 1), inp('Iluminância (lux, vazio: padrão)', 'lux', 1), no('strong', { textContent: 'Equipamentos (W)' }), eq);
+    if (pode) lado.append(botao('Adicionar equipamento', () => { guardar(); a.equipamentos.push({ tipo: { banheiro: 'chuveiro', cozinha: 'forno', servico: 'lavaroupas' }[a.tipo] || 'ar9' }); painel(); }), no('p', {}, botao('Voltar à lista', () => { sel = null; painel(); desenhar(); }), ' ', botao('Excluir ambiente', () => { guardar(); G.ambientes = G.ambientes.filter((x) => x !== a); sel = null; painel(); desenhar(); }, 'perigo')));
+  }
+  // ---------- arquivos ----------
+  const info = q('arquivo-info'); const LADO = 4200;
+  function carregarLeitor() { if (window.SGI_LEITOR_PDF) return Promise.resolve(window.SGI_LEITOR_PDF); return new Promise((ok, no2) => { const s = document.createElement('script'); s.src = window.SGI_CASCA ? 'leitor-pdf.js' : '/static/js/leitor-pdf.js'; s.onload = () => ok(window.SGI_LEITOR_PDF); s.onerror = () => no2(new Error('leitor')); document.head.appendChild(s); }); }
+  const exportar = (c) => { let u = c.toDataURL('image/png'); if (u.length > 6.5e6) u = c.toDataURL('image/jpeg', 0.86); if (u.length > 11.5e6) u = c.toDataURL('image/jpeg', 0.6); return u; };
+  function nova(f, nome, texto) { if (hist.length || G.ambientes.length) hist.length = 0; fundo = f; fundo.nova = true; vertices.length = 0; if (f.vetores) f.vetores.forEach((l) => { for (let i = 0; i < l.length; i += 2) if (vertices.length < 60000) vertices.push([l[i], l[i + 1]]); }); campo('fundo_nome').value = nome; E.sobre = []; info.textContent = texto; marcar(); pintarFundo(); pintarProjeto(); sel = null; ajustarVista(); painel(); usar(f.calibrado ? 'ret' : 'escala'); }
+  async function lerPdf(f) {
+    const L = await carregarLeitor(); const doc = await L.getDocument({ data: new Uint8Array(await f.arrayBuffer()), isEvalSupported: false, disableFontFace: true, useSystemFonts: false }).promise; let n = 1; if (doc.numPages > 1) { const r = window.prompt(`O PDF tem ${doc.numPages} páginas. Qual é a planta deste pavimento?`, '1'); if (r === null) return; n = Math.min(doc.numPages, Math.max(1, parseInt(r, 10) || 1)); }
+    const pg = await doc.getPage(n); const b = pg.getViewport({ scale: 1 }); const vp = pg.getViewport({ scale: Math.min(8, LADO / Math.max(b.width, b.height)) }); const c = document.createElement('canvas'); c.width = Math.round(vp.width); c.height = Math.round(vp.height); const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); await pg.render({ canvasContext: g, viewport: vp }).promise;
+    const mp = (b.width * 25.4) / 72 / 1000; const esc = num(window.prompt('Escala impressa na planta (só o número depois de 1:). Deixe vazio para calibrar por uma medida conhecida.', '') || ''); nova({ tipo: 'imagem', url: exportar(c), w: c.width, h: c.height, mpp: ((esc > 0 ? esc : 50) * mp) / c.width, calibrado: esc > 0 }, f.name, esc > 0 ? `${f.name}: escala 1:${esc} aplicada. Confira com a ferramenta de calibração numa parede cotada.` : `${f.name}: calibre a escala.`);
+  }
+  async function lerImagem(f) { const im = await createImageBitmap(f, { imageOrientation: 'from-image' }); const k = Math.min(1, LADO / Math.max(im.width, im.height)); const c = document.createElement('canvas'); c.width = Math.round(im.width * k); c.height = Math.round(im.height * k); const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(im, 0, 0, c.width, c.height); nova({ tipo: 'imagem', url: exportar(c), w: c.width, h: c.height, mpp: 20 / c.width, calibrado: false }, f.name, `${f.name}: calibre a escala.`); }
+  async function lerDxf(f) {
+    const buf = await f.arrayBuffer(); if (/^AutoCAD Binary/.test(new TextDecoder('latin1').decode(buf.slice(0, 22)))) throw new Error('DXF binário: salve como DXF de texto (ASCII).'); const r = window.SGI_dxf(new TextDecoder('utf-8').decode(buf)); if (!r.linhas.length) throw new Error('O DXF não tem linhas que o sistema consiga ler.'); const un = { 1: 0.0254, 2: 0.3048, 4: 0.001, 5: 0.01, 6: 1 }[r.unidade]; const T = Math.max(r.w, r.h); let k = un; if (!k || T * k > 3000 || T * k < 1.5) k = T > 3000 ? 0.001 : T > 300 ? 0.01 : 1;
+    nova({ tipo: 'vetor', vetores: r.linhas.map((l) => l.map((v) => Math.round(v * k * 1000) / 1000)), calibrado: false }, f.name, `${f.name}: ${br(r.w * k)} x ${br(r.h * k)} m pela unidade do arquivo. Confira medindo uma parede conhecida.`);
+  }
+  if (q('arquivo')) q('arquivo').addEventListener('change', async () => {
+    const f = q('arquivo').files[0]; if (!f) return; if (f.size > 40 * 1024 * 1024) { window.alert('Arquivo maior que 40 MB.'); return; } info.textContent = 'Lendo a planta, aguarde.';
+    try { if (/\.dwg$/i.test(f.name)) throw new Error('Arquivo DWG: no AutoCAD, use Salvar como DXF ou exporte em PDF.'); if (/\.dxf$/i.test(f.name)) await lerDxf(f); else if (/\.pdf$/i.test(f.name) || f.type === 'application/pdf') await lerPdf(f); else await lerImagem(f); } catch (e) { info.textContent = e && /DXF|DWG/.test(e.message) ? e.message : 'Não foi possível ler este arquivo. Tente exportar a planta em PDF, PNG ou DXF.'; }
+  });
+  // ---------- botões ----------
+  form.querySelectorAll('[data-ferramenta]').forEach((b) => b.addEventListener('click', () => { if (b.dataset.ferramenta === 'escala' && !fundo) { window.alert('Envie primeiro uma planta. Sem planta, os ambientes já são desenhados em metros.'); return; } usar(b.dataset.ferramenta); }));
+  q('mais').addEventListener('click', () => zoom(1 / 1.3)); q('menos').addEventListener('click', () => zoom(1.3)); q('ajustar').addEventListener('click', () => { ajustarVista(); desenhar(); }); ['ver-fundo', 'ver-amb', 'ver-proj'].forEach((k) => q(k).addEventListener('change', desenhar));
+  if (q('desfazer')) q('desfazer').addEventListener('click', () => { if (pts.length) pts.pop(); else if (hist.length) { const v = JSON.parse(hist.pop()); Object.keys(G).forEach((k) => delete G[k]); Object.assign(G, v); if (!G.ambientes.some((a) => a.id === sel)) sel = null; pintarProjeto(); } painel(); desenhar(); });
+  if (q('medidas')) q('medidas').addEventListener('click', () => {
+    if (fundo && !fundo.calibrado) { usar('escala'); return; } const n = no('input', { maxLength: 60 }); const c = no('input', { inputMode: 'decimal' }); const l = no('input', { inputMode: 'decimal' }); const lg = no('select', {}, no('option', { value: 'd', textContent: 'À direita do último' }), no('option', { value: 'b', textContent: 'Abaixo do último' })); const ok = () => { const w = num(c.value); const h = num(l.value); if (!(w > 0 && h > 0)) return; const u = G.ambientes[G.ambientes.length - 1]; let x = 0; let y = 0; if (u) { const xs = u.pontos.map((p) => p[0]); const ys = u.pontos.map((p) => p[1]); x = lg.value === 'd' ? Math.max(...xs) : Math.min(...xs); y = lg.value === 'd' ? Math.min(...ys) : Math.max(...ys); } novoAmbiente([[x, y], [x + w, y], [x + w, y + h], [x, y + h]], n.value); ajustarVista(); usar('mover'); };
+    lado.replaceChildren(no('h2', { textContent: 'Ambiente por medidas' }), rot('Nome', n), rot('Largura na horizontal (m)', c), rot('Comprimento na vertical (m)', l), rot('Posição', lg), botao('Adicionar', ok, 'primario')); n.focus();
+  });
+  if (q('limpar-ajustes')) q('limpar-ajustes').addEventListener('click', () => { guardar(); G.ajustes = {}; pintarProjeto(); dica.textContent = 'Salve para refazer o desenho.'; });
+  if (q('disciplina')) q('disciplina').addEventListener('change', () => { const u = q('disciplina').dataset.url + q('disciplina').value; if (sujo && !window.confirm('Há alterações não salvas neste pavimento. Trocar mesmo assim?')) return; if (window.SGI_CASCA) window.location.hash = '#' + u; else window.location.href = u; });
+  form.addEventListener('submit', (e) => {
+    const b = e.submitter; if (b && b.name === 'excluir') return; if (b && b.dataset.prj === 'remover-fundo') { campo('fundo_acao').value = 'remover'; campo('calibrado').value = ''; }
+    campo('geometria').value = JSON.stringify(G); if (fundo && !(b && b.dataset.prj === 'remover-fundo')) { if (fundo.nova || (fundo.tipo === 'vetor' && fundo.mudou)) { campo('fundo_acao').value = 'trocar'; campo('fundo_tipo').value = fundo.tipo; campo('fundo').value = fundo.tipo === 'vetor' ? JSON.stringify(fundo.vetores.map((l) => l.map((v) => Math.round(v * 1000) / 1000))) : fundo.url; campo('fundo_w').value = fundo.w || ''; campo('fundo_h').value = fundo.h || ''; if (!campo('fundo_nome').value) campo('fundo_nome').value = info.textContent.slice(0, 120); } campo('mpp').value = fundo.mpp || ''; campo('calibrado').value = fundo.calibrado ? '1' : '0'; }
+  });
+  pintarFundo(); pintarProjeto(); ajustarVista(); painel(); usar(fundo && !fundo.calibrado && pode ? 'escala' : 'mover');
+};
+// Leitor de DXF de texto: linhas, polilinhas (com arcos), círculos, arcos, elipses, splines e blocos
+window.SGI_dxf = function (txt) {
+  const L = txt.split(/\r\n|\r|\n/); const P = []; for (let i = 0; i + 1 < L.length; i += 2) P.push([parseInt(L[i], 10), L[i + 1].trim()]); let un = 0; const blocos = {}; let ents = []; let sec = ''; let i = 0; let bloco = null;
+  while (i < P.length) {
+    const [c, v] = P[i]; if (c === 9 && v === '$INSUNITS') { un = parseInt((P[i + 1] || [0, '0'])[1], 10) || 0; i += 2; continue; } if (c !== 0) { i++; continue; } if (v === 'SECTION') { sec = (P[i + 1] || [])[1]; i += 2; continue; } if (v === 'ENDSEC') { sec = ''; i++; continue; }
+    const e = { t: v, d: [] }; i++; while (i < P.length && P[i][0] !== 0) { e.d.push(P[i]); i++; } if (sec === 'BLOCKS') { if (v === 'BLOCK') { bloco = { nome: g1(e, 2), x: n1(e, 10), y: n1(e, 20), e: [] }; blocos[bloco.nome] = bloco; } else if (v === 'ENDBLK') bloco = null; else if (bloco) bloco.e.push(e); } else if (sec === 'ENTITIES') ents.push(e);
+  }
+  function g1(e, k) { const x = e.d.find((q) => q[0] === k); return x ? x[1] : ''; } function n1(e, k, p) { const v = parseFloat(g1(e, k)); return Number.isFinite(v) ? v : p || 0; } const saida = []; let total = 0; const arco = (cx, cy, r, a0, a1) => { if (a1 <= a0) a1 += Math.PI * 2; const n = Math.max(4, Math.ceil((a1 - a0) / 0.3)); const p = []; for (let k = 0; k <= n; k++) { const a = a0 + ((a1 - a0) * k) / n; p.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]); } return p; };
+  const bojo = (v, fech) => { const r = []; const n = v.length; for (let k = 0; k < n; k++) { const a = v[k]; r.push([a[0], a[1]]); const b = v[(k + 1) % n]; if (!a[2] || (k === n - 1 && !fech)) continue; const ang = 4 * Math.atan(a[2]); const d = Math.hypot(b[0] - a[0], b[1] - a[1]); if (!d) continue; const m = Math.max(3, Math.ceil(Math.abs(ang) / 0.3)); const raio = d / 2 / Math.sin(ang / 2); const h = raio * Math.cos(ang / 2); const cx = (a[0] + b[0]) / 2 - ((b[1] - a[1]) / d) * h; const cy = (a[1] + b[1]) / 2 + ((b[0] - a[0]) / d) * h; const s = Math.atan2(a[1] - cy, a[0] - cx); for (let j = 1; j < m; j++) r.push([cx + Math.abs(raio) * Math.cos(s + (ang * j) / m), cy + Math.abs(raio) * Math.sin(s + (ang * j) / m)]); } if (fech && r.length) r.push(r[0]); return r; };
+  function andar(lista, f, nivel) {
+    for (let k = 0; k < lista.length && total < 150000; k++) {
+      const e = lista[k]; let p = null; if (g1(e, 60) === '1') continue;
+      if (e.t === 'LINE') p = [[n1(e, 10), n1(e, 20)], [n1(e, 11), n1(e, 21)]]; else if (e.t === 'LWPOLYLINE') { const v = []; e.d.forEach(([c, x]) => { if (c === 10) v.push([parseFloat(x), 0, 0]); else if (c === 20 && v.length) v[v.length - 1][1] = parseFloat(x); else if (c === 42 && v.length) v[v.length - 1][2] = parseFloat(x); }); p = bojo(v, n1(e, 70) & 1); } else if (e.t === 'POLYLINE') { const v = []; const fech = n1(e, 70) & 1; if (n1(e, 70) & 80) continue; while (k + 1 < lista.length && lista[k + 1].t === 'VERTEX') { k++; v.push([n1(lista[k], 10), n1(lista[k], 20), n1(lista[k], 42)]); } p = bojo(v, fech); } else if (e.t === 'CIRCLE') p = arco(n1(e, 10), n1(e, 20), n1(e, 40), 0, Math.PI * 2); else if (e.t === 'ARC') p = arco(n1(e, 10), n1(e, 20), n1(e, 40), (n1(e, 50) * Math.PI) / 180, (n1(e, 51) * Math.PI) / 180);
+      else if (e.t === 'ELLIPSE') { const cx = n1(e, 10); const cy = n1(e, 20); const mx = n1(e, 11); const my = n1(e, 21); const z = n1(e, 40, 1); p = arco(0, 0, 1, n1(e, 41), n1(e, 42, Math.PI * 2)).map(([a, b]) => [cx + a * mx - b * z * my, cy + a * my + b * z * mx]); } else if (e.t === 'SPLINE') { const v = []; const tem = e.d.some((x) => x[0] === 11); const a = tem ? 11 : 10; e.d.forEach(([c, x]) => { if (c === a) v.push([parseFloat(x), 0]); else if (c === a + 10 && v.length) v[v.length - 1][1] = parseFloat(x); }); p = v; }
+      else if (e.t === 'INSERT' && nivel < 6 && blocos[g1(e, 2)]) { const b = blocos[g1(e, 2)]; const x = n1(e, 10); const y = n1(e, 20); const sx = n1(e, 41, 1) || 1; const sy = n1(e, 42, 1) || 1; const r = (n1(e, 50) * Math.PI) / 180; const co = Math.cos(r); const si = Math.sin(r); andar(b.e, (q) => { const u = (q[0] - b.x) * sx; const v = (q[1] - b.y) * sy; return f([x + u * co - v * si, y + u * si + v * co]); }, nivel + 1); continue; }
+      if (p && p.length > 1) { p = p.map(f); if (p.every((q) => Number.isFinite(q[0]) && Number.isFinite(q[1]))) { saida.push(p); total += p.length; } }
+    }
+  }
+  andar(ents, (p) => p, 0); if (!saida.length) return { linhas: [], w: 0, h: 0, unidade: un };
+  // descarta pontos muito longe do desenho principal (lixo comum em arquivos de CAD)
+  const xs = saida.map((l) => l[0][0]).sort((a, b) => a - b); const ys = saida.map((l) => l[0][1]).sort((a, b) => a - b); const pc = (v, f) => v[Math.floor((v.length - 1) * f)]; const mx = (pc(xs, 0.98) - pc(xs, 0.02)) * 1.5 || Infinity; const my = (pc(ys, 0.98) - pc(ys, 0.02)) * 1.5 || Infinity; const cx = pc(xs, 0.5); const cy = pc(ys, 0.5); const bons = saida.filter((l) => l.every((p) => Math.abs(p[0] - cx) <= mx * 1.5 && Math.abs(p[1] - cy) <= my * 1.5)); const uso = bons.length > saida.length * 0.8 ? bons : saida; let x0 = Infinity; let x1 = -Infinity; let y0 = Infinity; let y1 = -Infinity; uso.forEach((l) => l.forEach((p) => { x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); }));
+  return { linhas: uso.map((l) => l.flatMap((p) => [p[0] - x0, y1 - p[1]])), w: x1 - x0, h: y1 - y0, unidade: un };
+};
+</script>
+<script>'use strict';
 // Comportamentos das telas. No modo casca (GitHub Pages) a página é trocada sem recarregar,
 // então tudo fica em SGI_iniciar(raiz), chamada a cada tela exibida.
 window.SGI_iniciar = function (raiz) {
@@ -204,6 +453,34 @@ window.SGI_iniciar = function (raiz) {
     const menu = b.closest('.menu'); const aberto = menu.classList.toggle('aberto');
     b.setAttribute('aria-expanded', String(aberto)); b.textContent = aberto ? 'Fechar' : 'Menu';
   }));
+
+  // Sala de aula online: fotos e vídeos vêm do servidor (no modo casca, de outro endereço)
+  document_.querySelectorAll('[data-midia]').forEach((el) => { el.src = (window.SGI_API ? window.SGI_API.replace(/\/$/, '') : '') + el.dataset.midia; });
+  document_.querySelectorAll('[data-pct]').forEach((el) => { el.style.width = Math.max(0, Math.min(100, Number(el.dataset.pct) || 0)) + '%'; });
+  // tempo de estudo: avisa o servidor a cada minuto enquanto a página está aberta e visível
+  if (window.__eadTimer) { clearInterval(window.__eadTimer); window.__eadTimer = null; }
+  const blocoEad = document_.querySelector('[data-ead-batida]');
+  if (blocoEad) {
+    const i = blocoEad.dataset.eadBatida;
+    const minimo = Number(blocoEad.dataset.eadMinimo);
+    const barra = blocoEad.querySelector('[data-ead-prog]');
+    const textoEad = blocoEad.querySelector('[data-ead-texto]');
+    const botao = blocoEad.querySelector('[data-ead-concluir]');
+    let oculto = false;
+    window.__eadTimer = setInterval(async () => {
+      if (!document.body.contains(blocoEad)) return;
+      if (document.hidden) { oculto = true; return; }
+      const retomar = oculto; oculto = false;
+      try {
+        const r = await enviar('/aluno/batida', { method: 'POST', body: new URLSearchParams({ i, _csrf: csrf, retomar: retomar ? '1' : '' }), headers: { 'x-csrf-token': csrf, Accept: 'application/json' } });
+        const j = await r.json();
+        if (!j.ok) return;
+        if (barra) barra.style.width = j.pct + '%';
+        if (textoEad) textoEad.textContent = `${Math.floor(j.seg / 60)} de ${Math.round(minimo / 60)} minutos. O tempo só conta com esta página aberta e visível.`;
+        if (botao && j.pode) botao.disabled = false;
+      } catch { /* sem internet: tenta no próximo minuto */ }
+    }, (Number(blocoEad.dataset.eadIntervalo) || 60) * 1000);
+  }
 
   // Confirmação antes de ações irreversíveis
   document_.querySelectorAll('form[data-confirmar]').forEach((f) => f.addEventListener('submit', (e) => { if (!window.confirm(f.dataset.confirmar)) e.preventDefault(); }));
@@ -329,6 +606,7 @@ window.SGI_iniciar = function (raiz) {
   }
 
   // Tabelas editáveis dos laudos
+  if (window.SGI_projetos) window.SGI_projetos(document_);
   document_.querySelectorAll('.campo-tabela').forEach((bloco) => {
     const corpo = bloco.querySelector('tbody');
     bloco.querySelector('.adicionar-linha').addEventListener('click', () => {
@@ -588,7 +866,7 @@ document.addEventListener('click', async (ev) => {
     if (href.startsWith('#') && !href.startsWith('#/')) { e.preventDefault(); const el = document.getElementById(href.slice(1)); if (el) el.scrollIntoView(); return; }
     if (!href.startsWith('/') || href.startsWith('//')) return; // externos seguem normais
     e.preventDefault();
-    if (/\.(pdf|csv|xml)(\?|$)|\/pdf(\?|$)|\/arquivo(\?|$)/.test(href)) {
+    if (/\.(pdf|csv|xml|dxf)(\?|$)|\/pdf(\?|$)|\/arquivo(\?|$)/.test(href)) {
       try { await tratar(await chamar(href)); } catch { window.alert('Não foi possível baixar o arquivo.'); }
       return;
     }
